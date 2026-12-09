@@ -1,20 +1,20 @@
 {
-  "name": "claripy",
-  "package": "claripy",
-  "version": "1.0.0",
-  "title": "مكتبة claripy — مكتبة claripy للغة APL للغة APL",
-  "description": "مكتبة claripy للغة APL. كلمات عربية للغة APL تلف حزمة claripy.",
-  "entry": "claripy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "claripy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "claripy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-claripy"
+ "name": "claripy",
+ "package": "claripy",
+ "version": "1.0.0",
+ "title": "مكتبة claripy للغة APL",
+ "description": "مكتبة claripy للغة APL. كلمات عربية للغة APL تلف حزمة claripy.",
+ "entry": "claripy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "claripy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "claripy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-claripy"
 }
